@@ -1,0 +1,7 @@
+emnist_source_files/
+*.csv
+*.npy
+
+__pycache__/
+
+raw/
